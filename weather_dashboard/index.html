@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Weather Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Live Weather Dashboard</h1>
+
+    <form id="search-form" novalidate>
+      <input
+        id="city-input"
+        type="text"
+        placeholder="Search a city, e.g. London"
+        autocomplete="off"
+        maxlength="60"
+        aria-label="City name"
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="error" class="error" role="alert" hidden></p>
+    <div id="loader" class="loader" hidden>Loading weather…</div>
+
+    <section id="current"></section>
+
+    <section id="forecast-section">
+      <h2>5-Day Forecast</h2>
+      <div id="forecast" class="forecast-grid"></div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
